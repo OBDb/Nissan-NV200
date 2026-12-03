@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22120F|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.68
+  response: 7E80562120F0088
+- expected_values:
+    NV200_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.745
+  response: 7E80562120F0095

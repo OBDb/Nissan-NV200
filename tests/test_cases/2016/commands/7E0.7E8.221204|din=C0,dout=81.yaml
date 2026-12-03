@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221204|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_MAF_VOLTS_B1: 1.43
+  response: 7E805621204011E
+- expected_values:
+    NV200_MAF_VOLTS_B1: 1.75
+  response: 7E805621204015E

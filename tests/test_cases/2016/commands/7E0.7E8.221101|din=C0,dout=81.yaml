@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221101|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_ECT_1101: 51
+  response: '7E80462110165'
+- expected_values:
+    NV200_ECT_1101: 58
+  response: 7E8046211016C
+- expected_values:
+    NV200_ECT_1101: 61
+  response: 7E8046211016F
+- expected_values:
+    NV200_ECT_1101: 87
+  response: '7E80462110189'
+- expected_values:
+    NV200_ECT_1101: 89
+  response: 7E8046211018B
+- expected_values:
+    NV200_ECT_1101: 91
+  response: 7E8046211018D

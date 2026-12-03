@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221209|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_MAF: 0.66
+  response: '7E8056212090042'
+- expected_values:
+    NV200_MAF: 5.11
+  response: 7E80562120901FF
+- expected_values:
+    NV200_MAF: 5.13
+  response: '7E8056212090201'
+- expected_values:
+    NV200_MAF: 63.7
+  response: 7E80562120918E2

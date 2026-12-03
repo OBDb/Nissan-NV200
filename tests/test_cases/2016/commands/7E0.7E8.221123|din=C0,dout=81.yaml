@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221123|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_F_RAT_ADJ_B1: -14
+  response: '7E80462112356'
+- expected_values:
+    NV200_F_RAT_ADJ_B1: 18
+  response: '7E80462112376'

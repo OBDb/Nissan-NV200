@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22120D|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_PEDAL_POTENTIOMETER_TRACK_1_V: 0.735
+  response: 7E80562120D0093
+- expected_values:
+    NV200_PEDAL_POTENTIOMETER_TRACK_1_V: 1.265
+  response: 7E80562120D00FD
+- expected_values:
+    NV200_PEDAL_POTENTIOMETER_TRACK_1_V: 1.36
+  response: 7E80562120D0110
+- expected_values:
+    NV200_PEDAL_POTENTIOMETER_TRACK_1_V: 1.635
+  response: 7E80562120D0147
