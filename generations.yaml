@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Nissan_NV200"
+
+generations:
+  - name: "First Generation (M20)"
+    start_year: 2009
+    end_year: 2024
+    description: "Compact van on Nissan's B platform, sold as the NV200 and as the Chevrolet City Express in North America (2015-2018). North American vans use the 2.0 L MR20DE with a CVT; other markets add the 1.6 L HR16DE, the 1.5 dCi diesel and the electric e-NV200."

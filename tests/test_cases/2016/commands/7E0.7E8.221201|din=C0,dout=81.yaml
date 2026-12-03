@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221201|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_CURRENT_RPM: 700
+  response: '7E8056212010038'
+- expected_values:
+    NV200_CURRENT_RPM: 837.5
+  response: '7E8056212010043'
+- expected_values:
+    NV200_CURRENT_RPM: 850
+  response: '7E8056212010044'
+- expected_values:
+    NV200_CURRENT_RPM: 962.5
+  response: 7E805621201004D

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221208|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_FUEL_BASE_WIDTH: 3.56006
+  response: 7E8056212081C7B
+- expected_values:
+    NV200_FUEL_BASE_WIDTH: 4.10645
+  response: 7E80562120820DA

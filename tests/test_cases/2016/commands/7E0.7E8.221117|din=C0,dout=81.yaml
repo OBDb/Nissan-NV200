@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221117|din=C0,dout=81
+test_cases:
+- expected_values:
+    NV200_LOAD_1117: 16.86275
+  response: 7E8046211172B
+- expected_values:
+    NV200_LOAD_1117: 22.35294
+  response: '7E80462111739'
+- expected_values:
+    NV200_LOAD_1117: 25.88235
+  response: '7E80462111742'
+- expected_values:
+    NV200_LOAD_1117: 32.54902
+  response: '7E80462111753'
+- expected_values:
+    NV200_LOAD_1117: 33.33333
+  response: '7E80462111755'
+- expected_values:
+    NV200_LOAD_1117: 43.13725
+  response: 7E8046211176E
+- expected_values:
+    NV200_LOAD_1117: 44.70588
+  response: '7E80462111772'
